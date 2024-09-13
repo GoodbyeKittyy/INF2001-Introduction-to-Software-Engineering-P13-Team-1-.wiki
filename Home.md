@@ -1,6 +1,6 @@
 # Introduction
 
-![image](https://github.com/user-attachments/assets/a874f28e-fe7b-4f5a-8d28-99be098b5717)
+![image](https://github.com/user-attachments/assets/1237d8a9-dae9-4929-a303-15e26eb6fd82)
 
 The aim of this introductory module is to enable students to learn and apply the basic principles and processes of software engineering. It gives broad coverage of important terminologies, concepts and techniques in software engineering including commonly used software life-cycle process models (e.g. agile, waterfall, spiral, V-Model, etc.). Upon completion of this course, students will be able to perform basic requirements engineering and design, particularly using UML and be able to adopt appropriate process models for software development projects. They will also have a basic understanding of requirements engineering, software architecture, testing, software maintenance and project planning.
 
