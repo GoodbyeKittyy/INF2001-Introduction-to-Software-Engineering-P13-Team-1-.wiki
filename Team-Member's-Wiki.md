@@ -2,7 +2,7 @@ Welcome to our P13, Team 1's Wiki page! Below are the key contributors working t
 
 ## 1. LIU JIAXIN
 - **Username**: `jiaxin143`
-- **Role**: [Role/Position]
+- **Role**: Backend Developer
 - **Bio**: A brief introduction about Jiaxin’s role and contributions to the project.
 - **Specializations**: [Special skills, areas of focus, etc.]
 - **Contact**: [Email/Contact Details]
@@ -11,7 +11,7 @@ Welcome to our P13, Team 1's Wiki page! Below are the key contributors working t
 
 ## 2. MUHAMMAD IRFAN NUR ILHAM BIN HILMY IRWAN
 - **Username**: `earlyriser29`
-- **Role**: [Role/Position]
+- **Role**: QA Engineer
 - **Bio**: Muhammad Irfan is known for his [key strengths]. He brings expertise in [specific areas] to the team.
 - **Specializations**: [Special skills]
 - **Contact**: [Email/Contact Details]
@@ -20,7 +20,7 @@ Welcome to our P13, Team 1's Wiki page! Below are the key contributors working t
 
 ## 3. STEPHANIE LING KHAI-MEI
 - **Username**: `stephiling`
-- **Role**: [Role/Position]
+- **Role**: Frontend Developer
 - **Bio**: Stephanie is an essential team member, with a focus on [key responsibilities].
 - **Specializations**: [Specific technical or management skills]
 - **Contact**: [Email/Contact Details]
@@ -29,7 +29,7 @@ Welcome to our P13, Team 1's Wiki page! Below are the key contributors working t
 
 ## 4. MOHAMMAD HAIKAL BIN MOHAMMAD ZAMRI
 - **Username**: `klzazlk`
-- **Role**: [Role/Position]
+- **Role**: Team Lead
 - **Bio**: Haikal’s contribution to the project includes [specific focus areas].
 - **Specializations**: [Technical expertise]
 - **Contact**: [Email/Contact Details]
@@ -38,7 +38,7 @@ Welcome to our P13, Team 1's Wiki page! Below are the key contributors working t
 
 ## 5. SUMAIYA SHAH
 - **Username**: `maiya1234`
-- **Role**: [Role/Position]
+- **Role**: UI/UX DESIGNER
 - **Bio**: Sumaiya is passionate about [subject] and has been instrumental in [specific project contributions].
 - **Specializations**: [Expertise/Skills]
 - **Contact**: [Email/Contact Details]
