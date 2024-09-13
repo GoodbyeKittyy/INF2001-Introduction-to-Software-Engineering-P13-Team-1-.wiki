@@ -31,7 +31,8 @@ good work, and motivating to further self-development.
 ## 4. MOHAMMAD HAIKAL BIN MOHAMMAD ZAMRI
 - **Username**: `klzazlk`
 - **Role**: Team Lead
-- **Bio**: Haikal’s contribution to the project includes [specific focus areas].
+- **Bio**: Typically, given to one of the developers, not necessarily the best or most experienced. This person should have leadership qualities which allow for maintaining communication between remote
+development teams and for example – clients. Team leads ensure that the team has sufficient performance levels and is also responsible for conflict prevention and resolution.
 - **Specializations**: [Technical expertise]
 - **Contact**: [Email/Contact Details]
 
@@ -41,15 +42,6 @@ good work, and motivating to further self-development.
 - **Username**: `maiya1234`
 - **Role**: UI/UX DESIGNER
 - **Bio**: The primary duty of the UI designer is to prepare, or design, the user interface. This means transferring content, style, graphics connected with a client or product to a system presentation layer. Thanks to prototyping tools, such a person can – together with a client – prepare a template of the application’s user interface.
-
-Later, together with a UX designer and front-end developer, this member will work on providing a
-solution to continue per expectations and requirements. In many teams, the UX and UI designer may
-be the same member in the team.
-
-Contrary to the UI designer, the UX design’s function is a less ‘digital’ approach to a user interface. The UX designer – whereby UX means User Experience – must make sure that end users will have the best
-possible experience while using an application. Such person-based work not only consists of analysing
-user behaviour. It also takes into consideration what the competition is doing, and continuously
-changing human-computer interaction methods
 - **Specializations**: [Expertise/Skills]
 - **Contact**: [Email/Contact Details]
 
