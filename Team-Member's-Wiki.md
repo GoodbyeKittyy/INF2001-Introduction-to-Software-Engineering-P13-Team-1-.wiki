@@ -1,4 +1,4 @@
-Welcome to our P13, Team 1's Wiki page! Below are the key contributors working towards our shared success.
+Welcome to P13, Team 1 Member's Wiki page! Below are the key contributors working towards our shared success.
 
 ## 1. LIU JIAXIN
 - **Username**: `jiaxin143`
