@@ -43,7 +43,7 @@ development teams and for example – clients. Team leads ensure that the team h
 - **Role**: UI/UX DESIGNER
 - **Bio**: The primary duty of the UI designer is to prepare, or design, the user interface. This means transferring content, style, graphics connected with a client or product to a system presentation layer. Thanks to prototyping tools, such a person can – together with a client – prepare a template of the application’s user interface.
 - **Specializations**: Digital Supply Chain
-- **Contact**: [Email/Contact Details]
+- **Contact**: 2303102@sit.singaporetech.edu.sg
 
 ---
 
@@ -52,7 +52,7 @@ development teams and for example – clients. Team leads ensure that the team h
 - **Role**: Fullstack Developer
 - **Bio**: A non-specialized programmer in one specific area. Because of this, a full stack devel poper may appear less-advanced than a front-end or back-end developer. However, thanks to a broad range of knowledge and skills, they can implement a solution on every architectural layer of the system (view, business logic, database). In less complex, demanding projects where costs play a huge role, a full stack developer is indispensable
 - **Specializations**: Digital Supply Chain
-- **Contact**: 2303102@sit.singaporetech.edu.sg
+- **Contact**: 2303279@sit.singaporetech.edu.sg
 
 ---
 
